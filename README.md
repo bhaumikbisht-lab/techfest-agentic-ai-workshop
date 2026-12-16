@@ -28,7 +28,7 @@ Building the agent is one part. Making it work as a complete product is the real
 ## Credits
 
 - Workshop at **Techfest, IIT Bombay**
-- Guided live by **Manoranjan Rajguru** ([@monuminu](https://github.com/monuminu)) and **Kasam Shaikh** sir
+- Guided live by **Kasam Shaikh** sir and the workshop instructor team
 - Original lab material: [monuminu/Cypher-workshop26](https://github.com/monuminu/Cypher-workshop26) and [Osshaikh/agentic-ai-lab](https://github.com/Osshaikh/agentic-ai-lab) — all lab content belongs to its authors; this repo is my personal learning log of completing the workshop.
 
 ## About me
